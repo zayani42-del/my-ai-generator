@@ -1,4 +1,3 @@
-# .render/render.yaml
 version: "render.yaml#v1"
 workdir: "/app"
 
