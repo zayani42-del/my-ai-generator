@@ -1,4 +1,4 @@
-# my-ai-generator/.render/render.yaml
+# .render/render.yaml
 version: "render.yaml#v1"
 workdir: "/app"
 
