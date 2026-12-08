@@ -1,0 +1,12 @@
+# my-ai-generator/.render/render.yaml
+version: "render.yaml#v1"
+workdir: "/app"
+
+services:
+  - name: my-ai-generator
+    build: .
+    env:
+      STRIPE_API_KEY: sk_test_4eC39HqLyjGTlBk...your_stripe_secret_key...
+      STRIPE_PRICE_ID: price_1Pb...your_stripe_price_id...
+    ports:
+      - "5000"
