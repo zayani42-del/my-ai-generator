@@ -5,7 +5,7 @@ services:
   - name: my-ai-generator
     build: .
     env:
-      STRIPE_API_KEY: sk_test_4eC39HqLyjGTlBk...your_stripe_secret_key...
-      STRIPE_PRICE_ID: price_1Pb...your_stripe_price_id...
+      STRIPE_API_KEY: sk_test_your_real_key_here  # ← Remplacer par votre clé Stripe réelle
+      STRIPE_PRICE_ID: price_1Pbyour_price_id_here   # ← Remplacer par votre ID de prix Stripe
     ports:
       - "5000"
