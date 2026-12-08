@@ -1,11 +1,17 @@
 version: "render.yaml#v1"
 workdir: "/app"
 
+version: '1'
 services:
   - name: my-ai-generator
+  web:
     build: .
     env:
       STRIPE_API_KEY: sk_test_your_real_key_here  # ← Remplacer par votre clé Stripe réelle
       STRIPE_PRICE_ID: price_1Pbyour_price_id_here   # ← Remplacer par votre ID de prix Stripe
     ports:
       - "5000"
+      - "5000:5000"
+    env:
+      STRIPE_API_KEY: $STRIPE_API_KEY
+      STRIPE_PRICE_ID: $STRIPE_PRICE_ID
